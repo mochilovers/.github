@@ -36,7 +36,7 @@
 ## say hi
 
 <p align="center">
-  <img src="cards/f-team.png" width="264" alt="team: 8 of us">&nbsp;&nbsp;<a href="https://mochilovers.net"><img src="cards/f-site.png" width="264" alt="mochilovers.net: our site"></a>
+  <img src="cards/f-team.png" width="264" alt="team: 8 of us">&nbsp;&nbsp;<a href="https://mochilovers.net"><img src="cards/f-site.png" width="264" alt="mochilovers.net: our site"></a>&nbsp;&nbsp;<a href="https://discord.gg/girlymode"><img src="cards/f-discord.png" width="264" alt="discord: come say hi"></a>
 </p>
 
 <p align="center"><sub>(^ч^)</sub></p>
