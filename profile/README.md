@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cards/banner.png" width="810" alt="mochilovers: a small team that takes games apart, then builds the tools and mods we wanted">
+  <img src="cards/banner.png" width="810" alt="mochilovers: a small team that loves researching how games work">
 </p>
 
 <p align="center">
