@@ -2,10 +2,6 @@
   <img src="cards/banner.png" width="810" alt="mochilovers: a small team that loves researching how games work">
 </p>
 
-<p align="center">
-  we're eight people who like knowing how games work.
-</p>
-
 ## what we do
 
 <p align="center">
